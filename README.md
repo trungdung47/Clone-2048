@@ -1,6 +1,6 @@
-# Tên Dự Án Unity
+# Clone 2048
 
-Mô tả ngắn gọn về game hoặc tính năng chính của dự án.
+Game 2D đơn giản
 
 ## Công nghệ
 - Unity (C#)
